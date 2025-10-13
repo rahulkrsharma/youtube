@@ -29,3 +29,32 @@ export function getRandomUserIcon() {
   return `https://api.dicebear.com/9.x/${style}/svg?seed=${seed}`;
 }
 
+export function nthPrime(n) {
+  if (n < 1) return null;
+
+  let count = 0;
+  let num = 1;
+
+  while (count < n) {
+    num++;
+    if (isPrime(num)) count++;
+  }
+
+  return num;
+}
+
+function isPrime(num) {
+  if (num < 2) return false;
+  for (let i = 2; i * i <= num; i++) {
+    if (num % i === 0) return false;
+  }
+  return true;
+}
+
+// Example:
+console.log(nthPrime(1));  // 2
+console.log(nthPrime(5));  // 11
+console.log(nthPrime(10)); // 29
+console.log(nthPrime(100)); // 541
+
+

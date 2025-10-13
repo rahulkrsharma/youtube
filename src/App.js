@@ -4,6 +4,8 @@ import { createBrowserRouter, RouterProvider} from "react-router-dom"
 
 import MainContainer from "./components/MainContainer";
 import WatchVideo from "./components/WatchVideo";
+import HooksDemo from "./components/HooksDemo";
+import RefDemo from "./components/RefDemo";
 
 function App() {
 
@@ -19,6 +21,10 @@ function App() {
         {
           path:"watch",
           element:<WatchVideo/>
+        },
+        {
+          path:"hooksDemo",
+          element:<><HooksDemo/> <RefDemo/></>
         }
       ]
     }
